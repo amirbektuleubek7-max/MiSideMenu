@@ -1,0 +1,12 @@
+print("===== MiSide Cheat DEMO =====")
+
+esp = input("Включить ESP? (y/n): ")
+distance = input("Включить DISTANCE? (y/n): ")
+immortal = input("Включить IMMORTALITY? (y/n): ")
+
+print("\n===== SETTINGS =====")
+print("ESP:", esp)
+print("DISTANCE:", distance)
+print("IMMORTALITY:", immortal)
+
+print("\nDEMO запущена!")
